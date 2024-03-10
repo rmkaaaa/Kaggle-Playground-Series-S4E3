@@ -1,0 +1,12 @@
+{
+  "prior": {
+    "macro": 0.5,
+    "Pastry": 0.5,
+    "Z_Scratch": 0.5,
+    "K_Scatch": 0.5,
+    "Stains": 0.5,
+    "Dirtiness": 0.5,
+    "Bumps": 0.5,
+    "Other_Faults": 0.5
+  }
+}
